@@ -1,0 +1,12 @@
+{
+	"name": "DS_PostgreSql_SOURCE",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_PostgreSql_source",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "PostgreSqlV2Table",
+		"schema": []
+	}
+}
