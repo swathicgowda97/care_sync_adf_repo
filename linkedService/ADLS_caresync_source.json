@@ -1,0 +1,10 @@
+{
+	"name": "ADLS_caresync_source",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://pjcaresyncstorageaccount.dfs.core.windows.net/"
+		}
+	}
+}
