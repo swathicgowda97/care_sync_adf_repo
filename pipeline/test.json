@@ -48,7 +48,11 @@
 				"outputs": [
 					{
 						"referenceName": "DS_ADLS_Parquet_Sink",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"container": "landing",
+							"folder": "test"
+						}
 					}
 				]
 			}
