@@ -1,5 +1,5 @@
 {
-	"name": "pipeline1",
+	"name": "test",
 	"properties": {
 		"activities": [
 			{
@@ -47,7 +47,7 @@
 				],
 				"outputs": [
 					{
-						"referenceName": "DS_Parquet_SINK",
+						"referenceName": "DS_ADLS_Parquet_Sink",
 						"type": "DatasetReference"
 					}
 				]
