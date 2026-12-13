@@ -1,0 +1,12 @@
+{
+	"name": "DS_Source_table_lists_metadata_Asqldb",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_Metadata_tables",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	}
+}
